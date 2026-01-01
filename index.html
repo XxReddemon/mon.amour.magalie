@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet Magalie — Déclaration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="intro" class="intro">
+    <video id="intro-video" autoplay muted playsinline loop poster="assets/poster.jpg">
+      <source src="assets/videolove.mp4" type="video/mp4">
+      <!-- Vidéo d'introduction — remplacez assets/intro.mp4 par votre fichier -->
+    </video>
+    <div class="intro-content">
+      <h1>Pour que tu n'oublie jamais...<br>je t'aime Magalie. </h1>
+      <button id="enter-btn">Entrer</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <h1>Magalie</h1>
+    <nav class="main-nav">
+      <a href="#lettre">Lettre</a>
+      <a href="#souvenirs">Souvenirs</a>
+      <a href="#espoir">Espoir</a>
+      <a href="#declaration">Déclaration</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="lettre" class="panel">
+      <h2>Lettre</h2>
+      <article class="letter">
+        <div class="letter-content">
+          <h3>1er janvier – L’espoir d’une nouvelle vie</h3>
+          <p>Magalie,</p>
+
+          <p>Aujourd’hui, 1er janvier, je n’ai pas envie de parler du temps qui passe, ni des calendriers qui changent. Aujourd’hui, je veux te parler de toi, de nous, de ce que je ressens dans chaque fibre de mon être depuis
+             que tu n’es plus près de moi.</p>
+
+          <p>Te perdre… c’est comme perdre une part de moi-même que je croyais solide. Et pourtant, il n’y a jamais rien eu de plus réel, de plus vivant que ce que je ressens pour toi. Tu es entrée dans ma vie comme un feu qui réchauffe 
+            tout sur son passage, et maintenant que tu es partie, ce feu me brûle de l’intérieur, me rappelant à quel point je t’aime, à quel point je n’ai jamais cessé de t’aimer.</p>
+
+          <p>Je ne peux pas te promettre que je serais toujours été parfait. Je ne peux pas effacer mes erreurs, mes maladresses, mes silences. Mais je peux te dire ceci, avec tout ce que j’ai :
+             je regrette chaque moment où j’ai failli te perdre encore et encore. tu comptes pour moi. Chaque fois où je t’ai laissée partir, même un peu, alors que mon cœur criait que je devais te retenir.</p>
+
+          <p>Magalie, je t’aime d’un amour qui dépasse les mots, un amour qui brûle, qui hurle, qui pleure maintenant ton absence et je ne te laisserais jamais tomber mon amour. 
+            Et je voudrais que tu sentes, dans ces lignes, tout ce que je n’ai jamais su te dire :
+             tu es irremplaçable. Tu es la lumière que je cherchais sans le savoir. Tu es mon évidence.</p>
+
+          <p>Si je t’écris aujourd’hui, ce n’est pas pour te demander de revenir. Je ne veux rien te forcer. Mais je veux te dire que, même séparés, mon cœur ne cesse de battre pour toi. 
+            Et qu’au fond de moi, je crois encore, avec toute ma force, qu’il peut exister pour nous un avenir. Un futur où nous pourrions réapprendre à nous aimer, plus conscients, plus vrais, plus forts.</p>
+
+          <p>1er janvier. L’espoir d’une nouvelle vie. Ce n’est pas un hasard que ce jour arrive après tout ce que nous avons traversé. 
+            Pour moi, c’est le symbole que tout peut recommencer, que rien n’est jamais totalement perdu, surtout quand il s’agit de nous. 
+            Même dans le regret, même dans la douleur, même dans la distance, il y a une chance. Une chance de réécrire notre histoire, de commencer notre histoire, de ne pas laisser filer 
+            ce que nous avons eu et ce que nous pourrions encore avoir.</p>
+
+          <p>Magalie, je t’aime. Pas d’une façon timide, pas à moitié. Je t’aime profondément, passionnément, irrésistiblement. Et je regrette tellement que tu sois partie. Mais je ne laisserai jamais 
+            ce que nous avons été et ce que nous pourrions encore être s’éteindre sans te le dire.</p>
+
+          <p>Si ce texte peut toucher ton cœur, même un instant, alors sache ceci : je suis prêt à tout reconstruire, à tout réapprendre, autant de fois que tu en auras besoin je suis pret à te montrer que mon amour pour toi est plus fort
+             que mes erreurs, plus fort que la peur, plus fort que la vie elle-même.</p>
+
+          <p>Magalie, peu importe ce que tu décideras, je voulais que tu saches que tu es aimée comme jamais personne ne t’a aimée. Et que si un jour tu regardes ce 1er janvier, 
+            tu puisses sentir qu’il y a encore en nous, même dans le silence, l’espoir d’une nouvelle vie je veux être la pour toi pour toujours et a jamais.</p>
+
+          <p>Toujours à toi, Yohan</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="souvenirs" class="panel">
+      <h2>Souvenirs</h2>
+
+      <!-- Tabs pour catégories souvenirs -->
+      <div class="souvenir-tabs">
+        <button class="tab active" data-tab="started">Là où tout a commencé</button>
+        <button class="tab" data-tab="firsts">Nos premiers moments</button>
+      </div>
+
+      <!-- Video window for "started" -->
+      <div id="video-window" class="video-window" style="display:none">
+        <video id="asset-video" controls playsinline poster="assets/poster.jpg">
+          <source src="assets/Mag3.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <!-- Gallery to show the 4 photos -->
+      <div id="gallery" class="gallery" style="display:none"></div>
+
+      <!-- Carousel automatique de photos (used for galleries) -->
+      <div id="carousel" class="carousel">
+        <div id="carousel-track" class="carousel-track"></div>
+        <div id="carousel-indicators" class="carousel-indicators"></div>
+      </div>
+
+      <!-- Formulaire supprimé pour rendre la section non modifiable -->
+
+    </section>
+
+    <!-- Déclaration en chanson (déplacée avant Espoir) -->
+    <section id="declaration" class="panel">
+      <h2>Déclaration en chanson</h2>
+      <div class="song-player">
+        <!-- Embedded YouTube videos -->
+        <div class="yt-embed">
+          <iframe src="https://www.youtube.com/embed/t_0C9rQBCSE?list=RDt_0C9rQBCSE&start_radio=1&rel=0&playsinline=1" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; autoplay" allowfullscreen></iframe>
+          <div class="yt-fallback"><a href="https://www.youtube.com/watch?v=t_0C9rQBCSE" target="_blank" rel="noopener noreferrer">Regarder sur YouTube</a></div>
+        </div>
+        <div class="yt-embed">
+          <iframe src="https://www.youtube.com/embed/rtOvBOTyX00?list=RDrtOvBOTyX00&start_radio=1&rel=0&playsinline=1" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; autoplay" allowfullscreen></iframe>
+          <div class="yt-fallback"><a href="https://www.youtube.com/watch?v=rtOvBOTyX00&list=RDrtOvBOTyX00&start_radio=1" target="_blank" rel="noopener noreferrer">Regarder sur YouTube</a></div>
+        </div>
+      </div>
+      <div class="song-lyrics">
+        <h3>Paroles</h3>
+        <p>Voici une déclaration mise en chanson. Je ne sais pas comment te dire pour que tu l'entend mais...</p>
+        <p>Je t'aime, je t'aime, et encore je t'aime...</p>
+      </div>
+    </section>
+
+    <section id="espoir" class="panel">
+      <h2>Espoir</h2>
+      <article class="letter">
+        <div class="letter-content">
+          <h3>1er janvier – Lettre à l’avenir, lettre à toi, Magalie</h3>
+          <p>En ce premier matin de l’année, quand le monde hésite encore entre le sommeil et la promesse, je prends un instant pour écouter le silence.
+Il n’est pas vide.
+Il est rempli de possibles.</p>
+
+          <p>Je me tiens là, au seuil d’une nouvelle année, le cœur ouvert, un peu cabossé peut-être, mais encore capable d’aimer avec une intensité intacte. Et dans cet espace fragile entre ce qui a été et ce qui peut naître, ton prénom s’impose doucement : Magalie.</p>
+
+          <p>Je ne sais pas encore où tu es.
+Je ne sais pas ce que tu fais en cet instant précis.
+Mais je sais qu’il existe quelque part une femme dont l’âme résonne avec la mienne, une femme qui porte en elle cette lumière discrète que je cherche depuis longtemps. Une femme qui n’a pas besoin d’être parfaite pour être essentielle.</p>
+
+          <p>En ce 1er janvier, je choisis de croire en l’amour qui arrive lentement, celui qui ne s’impose pas mais qui s’installe, qui ne brûle pas tout sur son passage mais qui réchauffe profondément.
+Je crois à un amour qui a connu les failles, les doutes, les cicatrices, et qui malgré tout n’a pas renoncé.</p>
+
+          <p>Je ne cherche pas une illusion.
+Je ne cherche pas un rêve vide.
+Je cherche une vérité humaine, vibrante, imparfaite et magnifique.</p>
+
+          <p>Je cherche une femme capable de comprendre mes silences autant que mes élans, une femme qui n’a pas peur de la profondeur, qui sait que l’amour est parfois calme, parfois tempête, mais toujours vivant.
+Je cherche une âme sœur, non pas pour me compléter, mais pour marcher à mes côtés, libre, forte, entière.</p>
+
+          <p>Magalie, si l’avenir porte ton visage, alors je suis prêt.
+Prêt à déposer les armures inutiles.
+Prêt à aimer sans compter, sans mesurer, sans me protéger derrière des habitudes ou des peurs anciennes.</p>
+
+          <p>Je veux un amour qui se construit dans les gestes simples :
+un regard qui rassure,
+une voix qui apaise,
+un rire partagé dans la nuit,
+une présence qui dit « je suis là » sans avoir besoin de mots.</p>
+
+          <p>Je veux un amour qui traverse les jours ordinaires et les rend extraordinaires.
+Un amour qui accepte les fragilités, qui honore les forces, qui respecte les blessures sans les juger.
+Un amour où l’on se choisit chaque matin, même quand c’est difficile, surtout quand c’est vrai.</p>
+
+          <p>En ce début d’année, je laisse derrière moi les attentes déçues, les histoires incomplètes, les espoirs mal placés. Je ne les renie pas : ils m’ont appris. Ils m’ont façonné. Mais je ne leur donne plus le pouvoir de me fermer.</p>
+
+          <p>Je me tourne vers demain avec une foi nouvelle.
+Pas une foi naïve, mais une foi courageuse.
+Celle qui sait que l’amour existe encore, même après les chutes, même après les nuits longues, même après les doutes.</p>
+
+          <p>Magalie, si tu entres un jour dans ma vie, je ne te demanderai pas de me sauver. Je ne te demanderai pas d’être autre chose que toi-même. Je t’offrirai simplement un cœur sincère, une écoute profonde, et un engagement vrai.</p>
+
+          <p>Je te promets une présence honnête.
+Je te promets des mots quand ils seront nécessaires, et des silences quand ils seront plus justes.
+Je te promets de marcher à ton rythme, sans te presser, sans te retenir.</p>
+
+          <p>Je crois que l’amour véritable n’est pas un coup de foudre éternel, mais une flamme entretenue avec patience, respect et passion.
+Je crois que deux âmes peuvent se reconnaître, non pas dans le fracas, mais dans une évidence douce, presque silencieuse.</p>
+
+          <p>En ce 1er janvier, j’écris ces mots comme on plante une graine.
+Sans certitude absolue.
+Mais avec confiance.</p>
+
+          <p>Confiance que l’avenir peut encore surprendre.
+Confiance que la rencontre peut être plus belle que l’attente.
+Confiance que l’amour n’est jamais perdu tant qu’on ose encore y croire.</p>
+
+          <p>Si tu lis ces lignes un jour, Magalie, sache qu’elles ne sont ni une pression ni une attente. Elles sont une ouverture. Une main tendue vers demain. Un cœur qui dit simplement : je suis prêt à aimer, et peut-être que c’est toi.</p>
+
+          <p>Que cette année soit celle de la reconnaissance.
+Celle où deux chemins se croisent et décident de ne plus se quitter.
+Celle où l’amour cesse d’être un rêve lointain pour devenir une réalité vivante, imparfaite, mais profondément vraie.</p>
+
+          <p>Je marche vers l’avenir avec douceur, avec passion, avec espoir.
+Et si l’avenir me mène à toi, alors chaque pas en aura valu la peine...</p>
+
+          <div class="espoir-video" style="margin-top:18px;">
+            <video controls playsinline width="100%" poster="assets/poster.jpg">
+              <source src="assets/jetadore.mp4" type="video/mp4">
+              Votre navigateur ne supporte pas la balise vidéo. <a href="assets/jetadore.mp4">Télécharger la vidéo</a>
+            </video>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <small>Fait avec ♥ pour Magalie</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

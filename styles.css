@@ -1,0 +1,71 @@
+:root{
+  --bg: #0b0f14;
+  --card: #0f1720;
+  --accent: #ff6b8a;
+  --muted: #98a1ad;
+  --accent-dark: #ff5475;
+}
+*{box-sizing:border-box}
+body{font-family: 'Segoe UI', Roboto, Arial, sans-serif;background:var(--bg);margin:0;color:#e6eef6}
+.site-header{display:flex;align-items:center;justify-content:center;flex-direction:column;padding:36px 24px;background:transparent}
+.site-header h1{margin:0 0 8px 0;font-family: 'Georgia', serif;color:var(--accent);font-size:40px}
+.main-nav{display:flex;gap:18px}
+.main-nav a{margin:0;padding:10px 16px;border-radius:999px;background:transparent;color:var(--muted);text-decoration:none;font-weight:700}
+.main-nav a:hover{background:rgba(255,107,138,0.06);color:var(--accent)}
+.main-nav a.active{background:linear-gradient(90deg,var(--accent),var(--accent-dark));color:white}
+main{max-width:1000px;margin:28px auto;padding:0 18px}
+.panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.6);margin-bottom:18px}
+.letter{min-height:220px}
+.placeholder{color:var(--muted)}
+.letter-controls{margin-top:12px}
+button{background:var(--accent);border:none;color:white;padding:8px 12px;border-radius:8px;cursor:pointer}
+button.hidden{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:12px}
+.souvenir-card{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+.souvenir-card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.site-footer{padding:18px;text-align:center;color:var(--muted)}
+
+/* Intro full-screen */
+.intro{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#000;z-index:40}
+.intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(0.45)}
+.intro-content{position:relative;z-index:50;text-align:center;color:white}
+.intro-content h1{font-size:56px;margin:0}
+#enter-btn{margin-top:18px;padding:12px 18px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-dark));border:none;color:white;font-weight:700}
+
+/* Carousel styles */
+.carousel{position:relative;width:100%;height:520px;overflow:hidden;border-radius:12px;background:rgba(0,0,0,0.6);margin-bottom:12px}
+.carousel-track{display:flex;height:100%;transition:transform 0.7s ease}
+.carousel-slide{min-width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#000}
+.carousel-slide img{width:100%;height:100%;object-fit:cover}
+.carousel-indicators{position:absolute;left:50%;transform:translateX(-50%);bottom:10px;display:flex;gap:8px}
+.carousel-indicators button{width:10px;height:10px;border-radius:50%;border:none;background:rgba(255,255,255,0.35);cursor:pointer}
+.carousel-indicators button.active{background:linear-gradient(90deg,var(--accent),var(--accent-dark))}
+.souvenir-tabs{display:flex;gap:10px;margin-bottom:12px}
+.souvenir-tabs .tab{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:8px 12px;border-radius:999px;cursor:pointer}
+.souvenir-tabs .tab.active{background:linear-gradient(90deg,var(--accent),var(--accent-dark));color:white;border:none}
+.video-window{width:100%;max-width:980px;height:520px;margin-bottom:12px;border-radius:12px;overflow:hidden;background:#000}
+.video-window video{width:100%;height:100%;object-fit:cover}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px;border-radius:12px;overflow:hidden}
+.gallery img{width:100%;height:480px;object-fit:cover;border-radius:12px}
+.song-player{max-width:760px;margin:12px 0}
+.song-player audio{width:100%;border-radius:10px}
+.song-lyrics{margin-top:12px;color:var(--muted)}
+.yt-embed{width:100%;max-width:760px;margin:12px auto;border-radius:10px;overflow:hidden}
+.yt-embed iframe{width:100%;height:520px}
+.yt-fallback{text-align:center;margin-top:8px}
+.yt-fallback a{color:var(--accent);font-weight:700;text-decoration:none}
+.header-row{display:flex;align-items:center;gap:18px}
+.lang-toggle{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:8px 10px;border-radius:8px;cursor:pointer}
+
+/* Souvenirs: centered title and emphasized tabs */
+.panel h2 { text-align: center; color: var(--accent); font-size: 30px; margin-bottom: 10px; letter-spacing: 0.4px; }
+.souvenir-tabs { display: flex; gap: 12px; margin-bottom: 18px; justify-content: center; background: linear-gradient(180deg, rgba(255,255,255,0.01), transparent); padding: 10px; border-radius: 12px; }
+.souvenir-tabs .tab { background: transparent; border: 1px solid rgba(255,255,255,0.06); color: var(--muted); padding: 10px 18px; border-radius: 999px; cursor: pointer; font-weight: 800; font-size: 16px; box-shadow: 0 6px 16px rgba(0,0,0,0.45); transition: transform .18s, box-shadow .18s, color .18s; }
+.souvenir-tabs .tab:hover { transform: translateY(-3px); color: white; }
+.souvenir-tabs .tab.active { background: linear-gradient(90deg, var(--accent), var(--accent-dark)); color: white; box-shadow: 0 12px 30px rgba(255,107,138,0.12); transform: translateY(-4px) scale(1.02); }
+
+/* ensure the video / gallery area is centered under the tabs */
+.video-window, .gallery, .carousel { margin-left: auto; margin-right: auto; }
+
+@media (max-width:600px){.site-header{padding:14px}.site-header nav a{margin-left:8px;font-size:14px};main{padding:0 12px}}
+@media (max-width:800px){.gallery img{height:220px}.gallery{grid-template-columns:1fr 1fr}.yt-embed iframe{height:220px}}
